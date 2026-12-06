@@ -3,7 +3,7 @@
 
 ## About Me 🚀
 
-I'm a passionate **Statistics New Grad** with experience in **Python, SQL, Excel, and Power BI**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm a passionate **Statistics Grad** with experience in **Python, SQL, Excel, and Power BI**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
 - 🌱 Currently learning: **SQL**
 - 🔭 Working on: **Studying for the Financial Mathematics actuarial exam and refreshing coding knowledge**
