@@ -37,9 +37,9 @@ I'm a passionate **Statistics Grad** skilled in **Python, SQL, Excel, and Power 
 
 ### Walmart Weekly Sales Forecasting (https://github.com/neeratkgrewal-glitch/walmart-weekly-sales-forecasting)
 
-**Walmart Weekly Sales Forecasting** is a **project I completed in my Time Series Analysis course to predict future Walmart sales** built with **R** and **R Studio**. This project demonstrates my ability to **build and forecast ARIMA models, analyze time series data, and make predictions and recommendations**.
+**Walmart Weekly Sales Forecasting** is a **project I completed in my Time Series Analysis course, where I cleaned and analyzed 140,000+ sales records to predict future sales**, built using **R** and **RStudio**. This project demonstrates my ability to **analyze time series data, build and forecast ARIMA models, and make predictions and recommendations**.
 
-**Tools:** R, R Studio | **[View project →](https://github.com/neeratkgrewal-glitch/walmart-weekly-sales-forecasting)**
+**Tools:** R, RStudio | **[View project →](https://github.com/neeratkgrewal-glitch/walmart-weekly-sales-forecasting)**
 
 
 ## Get in Touch 📬
