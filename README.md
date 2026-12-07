@@ -31,14 +31,14 @@ I'm a passionate **Statistics Grad** skilled in **Python, SQL, Excel, and Power 
 
 ### HR Employee Attrition Analysis (https://github.com/neerat-grewal/HR-Employee-Attrition-Analysis)
 
-**HR Employee Attrition Analysis** is a project in which I queried a 1,470-employee public HR dataset to uncover what actually drives attrition. Using joins, aggregation, and conditional logic, I found that **overtime, not job satisfaction, is the strongest predictor of turnover**, with attrition nearly tripling for employees working overtime (30.5% vs. 10.4%). Sales employees working overtime were the highest-risk group at 37.5%.
+**HR Employee Attrition Analysis** is a project in which I queried a 1,470-employee public HR dataset to uncover what actually drives attrition. Using joins, aggregation, and conditional logic, I found that overtime, not job satisfaction, is the strongest predictor of turnover, with attrition nearly tripling for employees working overtime (30.5% vs. 10.4%). Sales employees working overtime were the highest-risk group at 37.5%.
 
 **Tools:** SQLite, SQL | **[View project →](https://github.com/neerat-grewal/HR-Employee-Attrition-Analysis)**
 
 
 ### Walmart Weekly Sales Forecasting (https://github.com/neeratkgrewal-glitch/walmart-weekly-sales-forecasting)
 
-**Walmart Weekly Sales Forecasting** is a **project I completed in my Time Series Analysis course, where I cleaned and analyzed 140,000+ sales records to predict future sales**, built using **R** and **RStudio**. This project demonstrates my ability to **analyze time series data, build and forecast ARIMA models, and make predictions and recommendations**.
+**Walmart Weekly Sales Forecasting** is a project I completed in my Time Series Analysis course, where I cleaned and analyzed 140,000+ sales records to predict future sales, built using R and RStudio. This project demonstrates my ability to analyze time series data, build and forecast ARIMA models, and make predictions and recommendations.
 
 **Tools:** R, RStudio | **[View project →](https://github.com/neeratkgrewal-glitch/walmart-weekly-sales-forecasting)**
 
